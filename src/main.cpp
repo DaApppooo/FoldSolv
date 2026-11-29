@@ -22,13 +22,13 @@ There's are two speed parameters that you can tweak:
             smaller.
 2. The number of simulation step per frame. On my computer with -O3 it runs at
    700fps so I could increase it to get efficiency. See far below, the given
-   value is 
+   value is W*H.
 
 Each step of the simulation the "adapter" selects two points and computes their
 expected distance (using the given metric), and their actual distance, and
 pushes both points a bit towards where they should be. This is a O(n^2) algorithm
 and there's probably better, but I just wrote this off the top of my head and
-didn't really spend much time bothering with optimization of correctness.
+didn't really spend much time bothering with optimization or correctness.
    
 To compile and run (if you have amake):
 ./amake sb run
